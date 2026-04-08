@@ -1,0 +1,20 @@
+{% extends 'base.html' %}
+
+{% block title %}Mon App{% endblock %}
+
+{% block content %}
+     <h1> Mon App</h1>
+          <p>
+               Bienvenue dans mon app
+          </p>
+          {% if nb_colis == 0 %}
+               <p>Il n'y a pas de colis</p>
+          {% else %}
+               <p>Il y a {{nb_colis}} colis dans l'entrepot {{nom_entrepot}} </p>
+               <a href="/parcels">Voir les Parcels</a>
+
+               <a href="/register">Enregister un colis</a>
+               <a href="/tracking">Suivre le Colis</a>
+          {% endif %}
+     
+{% endblock %}
